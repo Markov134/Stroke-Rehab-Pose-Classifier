@@ -1,2 +1,5 @@
 # Dataset files
 data/
+
+# Pycache files
+/src/__pycache__
